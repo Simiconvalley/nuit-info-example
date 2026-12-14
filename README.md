@@ -1,5 +1,16 @@
-# Nuit de l'info — exemple
+# Blackjack — exemple Nuit de l'info
 
-Le dépôt source ne contenait pas de code ni de livrable exécutable. Aucun
-programme n'est inventé ou publié ici; ce dépôt est un emplacement à compléter
-uniquement si un extrait partageable du projet est retrouvé.
+Démonstrateur autonome en HTML, CSS et JavaScript, extrait du projet de jeu web.
+Il utilise des cartes et des règles locales au navigateur, sans compte, serveur,
+stockage persistant, ressource graphique ou service externe.
+
+## Lancer
+
+```sh
+python3 -m http.server 8000
+```
+
+Ouvrir ensuite `http://localhost:8000` dans un navigateur.
+
+Cette copie ne contient pas les données de collection, les images, les pages
+capturées, les binaires ni les autres ressources du projet d'équipe.

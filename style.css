@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  --blanc-casse: #f7f4ec;
+  --noir: #17202a;
+  --orange: #f4a261;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #17202a;
+  color: var(--blanc-casse);
+}
+
+main {
+  width: min(100% - 2rem, 52rem);
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+header {
+  text-align: center;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--blanc-casse);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
